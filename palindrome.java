@@ -4,7 +4,7 @@ if (args.length == 0) {
 System.out.println("Please provide a word to check!");
 return;
 }
-String word = args[0];  // Take word from argument
+String word = args[0];
 if (isPalindrome(word)) {
 System.out.println(word + " is a palindrome!");
 } else {
